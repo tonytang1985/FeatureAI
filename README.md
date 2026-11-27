@@ -145,7 +145,7 @@ flowchart LR
 
 This methodology has a concrete application blueprint — a complete design of how it lands in real engineering: the multi-level split by Feature, the four technical models (online / batch / big-data / web), the @FeatTag scanning, the five-level knowledge structure, and the AGENT/SKILL harness that drives AI end-to-end development.
 
-See **[`docs/ai_native-blueprint.md`](docs/ai_native-blueprint.md)** — the English overview of the full application blueprint — and the fully translated **[`docs/ai_native.en.html`](docs/ai_native.en.html)** (English version of the original visual blueprint, all diagrams/SVGs). The original Chinese source remains at `docs/ai_native.html`. This is the "how to land it" counterpart of this document's "why."
+See **[`docs/ai_native-blueprint.md`](docs/ai_native-blueprint.md)** — the English overview of the full application blueprint — and the fully translated **[`docs/ai_native.en.html`](https://tonytang1985.github.io/FeatureAI/docs/ai_native.en.html)** (English version of the original visual blueprint, all diagrams/SVGs). The original Chinese source remains at **[`docs/ai_native.zh.html`](https://tonytang1985.github.io/FeatureAI/docs/ai_native.zh.html)**. This is the "how to land it" counterpart of this document's "why."
 
 ## License
 
